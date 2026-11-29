@@ -1,0 +1,13 @@
+conversation_id,objection,handled_by,outcome
+c01,Price,agent,continued
+c02,price,agent,ended
+c03,Timing,human,continued
+c04,timing,none,ended
+c05,Price,human,continued
+c06,Price,none,ended
+c07,Authority,agent,continued
+c08,Timing,agent,continued
+c09,Price,agent,ended
+c10,Competitor,none,ended
+c11,Competitor,none,ended
+c12,Authority,human,continued

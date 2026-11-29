@@ -1,0 +1,14 @@
+{
+  "name": "jaizendra-netizen/objection-handling-report",
+  "description": "PHP CLI and library: count the sales objections in a CSV you labelled, and show per objection who handled it (agent, human or nobody) and how often the conversation went on.",
+  "type": "project",
+  "license": "MIT",
+  "homepage": "https://www.onegtmlab.dev/glossary/ai-sales-agent",
+  "keywords": ["ai-sales-agent", "objections", "sales", "report", "gtm", "onegtmlab"],
+  "authors": [{"name": "OneGTMLab", "homepage": "https://www.onegtmlab.dev"}],
+  "require": { "php": ">=8.1" },
+  "autoload": { "psr-4": { "OneGTMLab\\ObjectionHandlingReport\\": "src/" } },
+  "bin": ["bin/objection-handling-report"],
+  "scripts": { "test": "php tests/run.php" },
+  "support": { "source": "https://github.com/jaizendra-netizen/objection-handling-report" }
+}

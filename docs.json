@@ -1,0 +1,10 @@
+{
+  "name": "objection-handling-report",
+  "description": "PHP CLI and library: count the sales objections in a CSV you labelled, and show per objection who handled it (agent, human or nobody) and how often the conversation went on.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
